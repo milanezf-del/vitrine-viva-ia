@@ -1,0 +1,31 @@
+
+ ⛅️ wrangler 4.169.0
+────────────────────
+✨ Compiled Worker successfully
+Using secrets defined in .dev.vars
+Your Worker has access to the following bindings:
+Binding                                                                   Resource                  Mode
+env.AI                                                                    AI                        remote
+env.CF_PAGES ("1")                                                        Environment Variable      local
+env.CF_PAGES_BRANCH ("main")                                              Environment Variable      local
+env.CF_PAGES_COMMIT_SHA ("0bab37d6c685af5170422efaccffae9fe9f99...")      Environment Variable      local
+env.CF_PAGES_URL ("https://0bab37d.vitrine-viva-ia.pages...")             Environment Variable      local
+env.TEXT_MODEL ("(hidden)")                                               Environment Variable      local
+env.IMAGE_MODEL ("(hidden)")                                              Environment Variable      local
+
+⎔ Establishing remote connection...
+⎔ Starting local server...
+[wrangler:info] Ready on http://127.0.0.1:8792
+✨ Compiled Worker successfully
+⎔ Reloading local server...
+⎔ Local server updated and ready
+[wrangler:info] POST /api/generate-text 503 Service Unavailable (18126ms)
+✨ Compiled Worker successfully
+⎔ Reloading local server...
+⎔ Local server updated and ready
+✨ Compiled Worker successfully
+⎔ Reloading local server...
+⎔ Local server updated and ready
+✨ Compiled Worker successfully
+⎔ Reloading local server...
+⎔ Local server updated and ready

@@ -4,9 +4,9 @@
   "private": true,
   "description": "Aplicação didática de marketing digital com Cloudflare Pages Functions e Workers AI.",
   "scripts": {
-    "dev": "wrangler pages dev public --ai AI"
+    "dev": "wrangler pages dev public --ai AI --compatibility-date=2026-11-27"
   },
   "devDependencies": {
-    "wrangler": "latest"
+    "wrangler": "^4.169.0"
   }
 }
