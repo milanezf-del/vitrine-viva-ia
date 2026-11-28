@@ -1,0 +1,106 @@
+* { box-sizing: border-box; }
+
+:root {
+  color: #2f291f;
+  background: #f7f3ea;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body { margin: 0; }
+
+.app-shell {
+  width: min(1080px, calc(100% - 32px));
+  margin: 32px auto 64px;
+}
+
+.hero {
+  margin-bottom: 24px;
+  padding: 32px;
+  border-radius: 20px;
+  color: #fff8e9;
+  background: #6f4e37;
+}
+
+.hero h1 { margin: 6px 0 10px; font-size: clamp(2rem, 7vw, 4rem); }
+.hero p { margin: 0; }
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.panel {
+  margin-bottom: 20px;
+  padding: 24px;
+  border: 1px solid #ddd3bd;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.field-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+label { display: grid; gap: 7px; font-weight: 700; }
+input, textarea {
+  width: 100%;
+  border: 1px solid #bbaF95;
+  border-radius: 8px;
+  padding: 11px 12px;
+  font: inherit;
+  color: inherit;
+  background: #fff;
+}
+
+textarea { resize: vertical; margin-bottom: 16px; }
+button {
+  border: 0;
+  border-radius: 8px;
+  padding: 11px 16px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  color: #fff;
+  background: #a44f28;
+}
+button:disabled { cursor: wait; opacity: 0.65; }
+
+.status { min-height: 24px; margin: 14px 0 0; }
+.results { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.results .panel { height: 100%; }
+
+.empty-state { color: #766d60; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.actions button { background: #486b58; }
+
+.text-block { margin: 14px 0; }
+.text-block strong { display: block; margin-bottom: 5px; }
+.text-block p { margin: 0; white-space: pre-wrap; }
+
+.image-result img {
+  display: block;
+  width: 100%;
+  max-height: 420px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+.image-result .download { margin-top: 12px; }
+
+.landing-preview {
+  grid-column: 1 / -1;
+  text-align: center;
+  background: #f1dfb8;
+}
+.landing-preview h2 { margin: 8px 0; }
+
+@media (max-width: 700px) {
+  .app-shell { width: min(100% - 20px, 1080px); margin-top: 10px; }
+  .hero, .panel { padding: 20px; }
+  .field-grid, .results { grid-template-columns: 1fr; }
+  .landing-preview { grid-column: auto; }
+}

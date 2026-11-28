@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vitrine Viva IA</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="hero">
+      <p class="eyebrow">Projeto didático de marketing digital</p>
+      <h1>Vitrine Viva IA</h1>
+      <p>Transforme um briefing fictício em textos, imagem e uma prévia de landing page.</p>
+    </header>
+
+    <section class="panel" aria-labelledby="briefing-title">
+      <h2 id="briefing-title">Briefing da campanha</h2>
+      <form id="campaign-form">
+        <div class="field-grid">
+          <label>
+            Marca
+            <input name="brand" value="Café Ipê" required>
+          </label>
+          <label>
+            Produto
+            <input name="product" value="Bolo de fubá" required>
+          </label>
+          <label>
+            Preço
+            <input name="price" value="R$ 12" required>
+          </label>
+          <label>
+            Validade
+            <input name="validity" value="Até domingo, enquanto houver disponibilidade" required>
+          </label>
+          <label>
+            Público-alvo
+            <input name="audience" placeholder="Ex.: moradores da região">
+          </label>
+          <label>
+            Tom da campanha
+            <input name="tone" placeholder="Ex.: acolhedor e direto">
+          </label>
+        </div>
+
+        <label>
+          Objetivo
+          <textarea name="goal" rows="3" placeholder="Ex.: chamar atenção para uma fatia especial da semana"></textarea>
+        </label>
+
+        <button id="generate-button" type="submit">Gerar campanha</button>
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="results" aria-label="Resultados da campanha">
+      <article class="panel">
+        <h2>Textos da campanha</h2>
+        <div id="text-results" class="empty-state">Os textos gerados aparecerão aqui.</div>
+        <div id="copy-actions" class="actions" hidden>
+          <button type="button" data-copy="title">Copiar título</button>
+          <button type="button" data-copy="mainText">Copiar texto principal</button>
+          <button type="button" data-copy="caption">Copiar legenda</button>
+        </div>
+      </article>
+
+      <article class="panel">
+        <h2>Imagem</h2>
+        <div id="image-result" class="image-result">
+          <p class="empty-state">A imagem gerada aparecerá aqui.</p>
+        </div>
+      </article>
+
+      <article class="panel landing-preview" aria-labelledby="preview-title">
+        <p class="eyebrow">Prévia fictícia</p>
+        <h2 id="preview-title">Café Ipê</h2>
+        <p id="preview-offer">Bolo de fubá por R$ 12, até domingo enquanto houver disponibilidade.</p>
+        <button id="demo-cta" type="button">Ver detalhes da oferta fictícia</button>
+      </article>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
